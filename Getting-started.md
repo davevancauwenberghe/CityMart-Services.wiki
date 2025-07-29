@@ -5,7 +5,7 @@
 Once the bot is live in your server, you can interact in two simple ways:
 
 #### 1. Mention‑based Keywords  
-Type: @CityMart Services <keyword>
+Type: @CityMart Services `<keyword>`
 
 Available keywords:
 - **community** → Roblox Community link  
