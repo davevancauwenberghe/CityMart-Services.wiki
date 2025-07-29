@@ -4,7 +4,6 @@ Welcome to the official documentation for **CityMart Services**, your friendly D
 
 - 🌟 **Discover** what CityMart Services can do  
 - 🚀 **Get started** quickly with setup and commands  
-- 🤝 **Contribute** improvements or report issues  
 - 📚 **Learn** about upcoming features
 
 ---
@@ -17,11 +16,9 @@ CityMart Services is a lightweight, zero‑hosting Discord bot that responds to 
 
 ## 📂 Navigation
 
-- **Home**: This welcome page  
-- **Getting Started**: Installation & configuration guide (_coming soon_)  
-- **Commands**: Full list of mention & slash commands (_coming soon_)  
-- **Contributing**: How to submit bug reports & pull requests (_coming soon_)  
-- **Changelog**: Release notes and updates (_coming soon_)  
+- **Home**: This welcome page
+- **Getting Started**: Installation & configuration guide
+- **Changelog**: Release notes and updates
 
 ---
 
